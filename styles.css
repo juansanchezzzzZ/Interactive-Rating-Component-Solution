@@ -1,0 +1,224 @@
+:root {
+    --Orange500: hsl(25, 97%, 53%);
+    --White: hsl(0, 100%, 100%);
+    --Grey500: hsl(217, 12%, 63%);
+    --Grey900: #212832;
+    --Grey950: hsl(216, 12%, 8%);
+    --Grey600: #2e3641;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Overpass", sans-serif;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 100dvh;
+
+    background-color: var(--Grey950);
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+
+}
+
+.card {
+    max-width: 26rem;
+    height: 26rem;
+    background-color: var(--Grey900);
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 2rem;
+
+    border-radius: 1.5rem;
+
+}
+
+.rating {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.star-icon-wrapper {
+    border-radius: 15rem;
+    padding: 1rem;
+    width: fit-content;
+
+    display: flex;
+    background-color: var(--Grey600);
+
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    color: var(--White);
+    font-size: 1.5rem;
+}
+
+
+p {
+    color: var(--Grey500);
+    font-size: 1rem;
+    text-align: left;
+}
+
+.rate-options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    margin-bottom: 1rem;
+
+}
+
+.rate-options span {
+    aspect-ratio: 1;
+    width: 3.5rem;
+    border-radius: 50%;
+    color: var(--Grey500);
+    background-color: var(--Grey600);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.15s ease,
+        color 0.2s ease,
+        transform 0.15s ease;
+}
+
+.rate-options span.active {
+    background-color: var(--Orange500);
+    color: var(--Grey900);
+}
+
+.rate-options span.selected {
+    background-color: var(--White);
+    color: var(--Grey900);
+}
+
+.rate-options span.error {
+    background-color: #ff4d4d;
+    color: white;
+    animation: shake 0.35s ease;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-4px);
+    }
+
+    40% {
+        transform: translateX(4px);
+    }
+
+    60% {
+        transform: translateX(-4px);
+    }
+
+    80% {
+        transform: translateX(4px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.submit-button {
+    color: var(--Grey950);
+    background-color: var(--Orange500);
+    border-style: none;
+    border-radius: 15rem;
+    width: 100%;
+    padding: 1rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.15ch;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.submit-button:hover {
+    background-color: var(--White);
+    color: var(--Grey900);
+}
+
+
+.submited {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.phone-icon-wrapper {
+    margin-top: 1rem;
+}
+
+.selection {
+    padding: .5rem .8rem .4rem .8rem;
+    background-color: var(--Grey600);
+    color: var(--Orange500);
+    border-radius: 15rem;
+    font-size: 0.9rem;
+    font-weight: 200;
+}
+
+.submited h1 {
+    font-size: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.submited p {
+    text-align: center;
+}
+
+
+
+.attribution {
+    margin-top: auto;
+    text-align: center;
+
+    color: var(--Grey500);
+
+
+}
+
+.attribution a {
+    text-decoration: none;
+
+    color: var(--Orange500);
+    transition: all 0.25s ease;
+}
+
+.attribution a:hover {
+
+    color: var(--White);
+}
